@@ -1,0 +1,45 @@
+.rf-node {
+  font-family: Inter, sans-serif;
+  color: #e6eef8;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00));
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 10px;
+  min-width: 160px;
+  min-height: 56px;
+}
+.node-title {
+  font-weight:700;
+  font-size:14px;
+  margin-bottom:8px;
+  color:#dffcf0;
+}
+.node-body {
+  font-size:13px;
+  color: #c8d7e6;
+}
+.node-controls input[type="text"], .node-controls select, .node-controls textarea {
+  width:100%;
+  padding:6px 8px;
+  margin-top:6px;
+  border-radius:6px;
+  border:1px solid rgba(255,255,255,0.04);
+  background: rgba(255,255,255,0.02);
+  color: #e6eef8;
+  font-size:13px;
+}
+.draggable {
+  cursor: grab;
+  user-select: none;
+  padding:10px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background: linear-gradient(180deg,#111827,#0b1220);
+  border:1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 4px 12px rgba(2,6,23,0.5);
+}
+.draggable span { color:#dbeafe; font-weight:600; }
